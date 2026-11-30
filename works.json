@@ -1,0 +1,100 @@
+[
+  {
+    "id": "cat-restaurant",
+    "title": "Restaurant & Food",
+    "category": "Restaurant & Food",
+    "categorySlug": "restaurant",
+    "type": "category-project",
+    "icon": "utensils",
+    "description": "Campaigns, food posters, menus and promotional creatives for restaurant brands.",
+    "tools": ["Canva", "Photoshop"],
+    "brand": "Restaurant Brands",
+    "image": "/works/restaurant/burger-promo.webp"
+  },
+  {
+    "id": "cat-retail",
+    "title": "Electronics & Fashion Retail",
+    "category": "Retail",
+    "categorySlug": "retail",
+    "type": "category-project",
+    "icon": "shoppingBag",
+    "description": "Offer graphics, campaigns and product-launch creatives for retail brands.",
+    "tools": ["Canva", "Illustrator"],
+    "brand": "Retail Brands",
+    "image": "/works/fashion/summer-festive.webp"
+  },
+  {
+    "id": "cat-healthcare",
+    "title": "Healthcare & Hospital",
+    "category": "Healthcare",
+    "categorySlug": "healthcare",
+    "type": "category-project",
+    "icon": "layers",
+    "description": "Promotional creatives for hospital and healthcare brands with clean, trustworthy layouts.",
+    "tools": ["Photoshop", "CorelDRAW"],
+    "brand": "Healthcare & Hospital",
+    "image": "/works/healthcare/health-check.webp"
+  },
+  {
+    "id": "cat-festival",
+    "title": "Festival & Seasonal",
+    "category": "Festival",
+    "categorySlug": "festival",
+    "type": "category-project",
+    "icon": "sparkles",
+    "description": "Festival, holiday, birthday and celebration designs that connect with audiences.",
+    "tools": ["Canva", "Adobe Express"],
+    "brand": "Seasonal Campaigns",
+    "image": "/works/festival/diwali-wishes.webp"
+  },
+  {
+    "id": "cat-branding",
+    "title": "Logo & Branding",
+    "category": "Branding",
+    "categorySlug": "branding",
+    "type": "category-project",
+    "icon": "penTool",
+    "description": "Logos, brand visuals and visual identity materials with strategic thinking.",
+    "tools": ["Illustrator", "CorelDRAW"],
+    "brand": "Visual Identity",
+    "image": "/works/branding/my-logo.webp"
+  },
+  {
+    "id": "cat-video",
+    "title": "AI Reels & Videos",
+    "category": "Video",
+    "categorySlug": "video",
+    "type": "category-project",
+    "icon": "play",
+    "description": "AI-generated promotional Reels and videos, edited and sequenced for maximum impact.",
+    "tools": ["CapCut", "Google Flow", "Firefly"],
+    "brand": "AI Video Lab",
+    "videoUrl": "https://www.instagram.com/",
+    "image": "/works/ai-videos/reel-thumb.webp"
+  },
+  {
+    "id": "cat-instagram",
+    "title": "Instagram Content",
+    "category": "Instagram",
+    "categorySlug": "instagram",
+    "type": "category-project",
+    "icon": "camera",
+    "description": "Posts, Stories and Reels across 30+ Instagram accounts. Strategy + design.",
+    "tools": ["Canva", "Photoshop"],
+    "brand": "30+ Instagram Accounts",
+    "image": "/works/instagram/feed-curation.webp"
+  },
+  {
+    "id": "cat-youtube",
+    "title": "YouTube Content",
+    "category": "YouTube",
+    "categorySlug": "youtube",
+    "type": "category-project",
+    "icon": "play",
+    "description": "Thumbnails, Shorts and supporting graphics across 1 YouTube account.",
+    "tools": ["Canva", "Photoshop"],
+    "brand": "1 YouTube Account",
+    "videoUrl": "https://www.youtube.com/",
+    "image": "/works/youtube/thumb-preview.webp"
+  }
+]
